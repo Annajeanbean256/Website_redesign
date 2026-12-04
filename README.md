@@ -1,3 +1,6 @@
+# Website_redesign
+Group project for university course CIS*2170 User Interface
+
 # User interface project - Website Design
 In our user interface class, we had to work with a real company called harvest hands to help them manage and design their online presence. The class was split into groups with each group getting their own module to focus on. The group I worked with had six people, and were tasked with managing their giving and distribution system. Harvest Hands' original process was recording this by hand on paper, so as a team we decided to create the design and prototype for a web application. The structure of the project was divided into 4 main checkpoints, each going through the steps of the design process.
 
